@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cristian Santos Neves — Fullstack Software Engineer specializing in Java, Quarkus, Spring Boot, DevOps, and cloud-native microservices.">
+  <meta name="theme-color" content="#0a0f1c">
+  <title>Cristian Santos Neves — Fullstack Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ════════════════════════════════════════════════════════════
+       CANVAS BACKGROUND — subtle particle network
+       ════════════════════════════════════════════════════════════ -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- ════════════════════════════════════════════════════════════
+       NAVIGATION
+       ════════════════════════════════════════════════════════════ -->
+  <header class="nav" id="navbar">
+    <nav class="nav__inner" aria-label="Primary">
+      <a href="#hero" class="nav__logo" aria-label="Home">
+        <span class="nav__logo-symbol">&lt;</span>CSN<span class="nav__logo-symbol">/&gt;</span>
+      </a>
+      <ul class="nav__links" role="list">
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#experience" class="nav__link">Experience</a></li>
+        <li><a href="#skills" class="nav__link">Skills</a></li>
+        <li><a href="#education" class="nav__link">Education</a></li>
+        <li><a href="#contact" class="nav__link nav__link--cta">Contact</a></li>
+      </ul>
+      <button class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ══════════════════════  HERO  ══════════════════════ -->
+    <section class="hero" id="hero">
+      <div class="hero__content reveal">
+        <p class="hero__greeting">Hello, I'm</p>
+        <h1 class="hero__name">Cristian Santos<br><span class="accent">Neves</span></h1>
+        <p class="hero__title">Fullstack Software Engineer</p>
+        <p class="hero__subtitle">
+          Java&nbsp;&bull; Quarkus&nbsp;&bull; Spring Boot&nbsp;&bull; DevOps&nbsp;&bull; Cloud&#8209;Native
+        </p>
+        <div class="hero__actions">
+          <a href="#contact" class="btn btn--primary">Get in Touch</a>
+          <a href="#experience" class="btn btn--ghost">View Experience</a>
+        </div>
+        <div class="hero__metrics">
+          <div class="metric reveal-stagger">
+            <span class="metric__value" data-count="3">0</span><span class="metric__plus">+</span>
+            <span class="metric__label">Years Experience</span>
+          </div>
+          <div class="metric reveal-stagger">
+            <span class="metric__value" data-count="2">0</span><span class="metric__plus">x</span>
+            <span class="metric__label">Oracle Certified</span>
+          </div>
+          <div class="metric reveal-stagger">
+            <span class="metric__value" data-count="3">0</span><span class="metric__plus">+</span>
+            <span class="metric__label">Companies</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__scroll-hint" aria-hidden="true">
+        <span class="hero__scroll-text">Scroll</span>
+        <span class="hero__scroll-line"></span>
+      </div>
+    </section>
+
+    <!-- ══════════════════════  ABOUT  ══════════════════════ -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section__heading reveal">
+          <span class="section__number">01.</span> About Me
+        </h2>
+        <div class="about__grid">
+          <div class="about__text reveal">
+            <p>
+              With over <strong>3 years of experience</strong> in the Java ecosystem, my focus is on building 
+              <span class="accent">high-availability</span> and <span class="accent">high-performance</span> systems. 
+              I have solid experience developing microservices using <strong>Spring Boot</strong> and 
+              <strong>Quarkus</strong>, always prioritizing clean architecture and scalable code.
+            </p>
+            <p>
+              Throughout my career, I have bridged the gap between web development and 
+              <strong>DevOps culture</strong>, automating pipelines and tests, and optimizing the software 
+              delivery lifecycle. Regarding databases, I am experienced in modeling, manipulating, 
+              and versioning <strong>SQL and NoSQL</strong> databases in production environments.
+            </p>
+            <p>
+              More than just a tech enthusiast since childhood, I am a strong advocate for 
+              <strong>knowledge sharing</strong>. I believe that the best code is built through collaboration 
+              and designed to make life easier for those who will maintain it in the future.
+            </p>
+          </div>
+          <aside class="about__details reveal">
+            <div class="glass-card about__info-card">
+              <h3 class="about__info-title">Quick Info</h3>
+              <ul class="about__info-list" role="list">
+                <li>
+                  <span class="about__info-label">Location</span>
+                  <span class="about__info-value">Recife, PE — Brazil</span>
+                </li>
+                <li>
+                  <span class="about__info-label">Role</span>
+                  <span class="about__info-value">Tech Consultant Pleno @ EY</span>
+                </li>
+                <li>
+                  <span class="about__info-label">English</span>
+                  <span class="about__info-value">Native / Bilingual</span>
+                </li>
+                <li>
+                  <span class="about__info-label">Spanish</span>
+                  <span class="about__info-value">Elementary</span>
+                </li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════  EXPERIENCE  ══════════════════════ -->
+    <section class="section" id="experience">
+      <div class="container">
+        <h2 class="section__heading reveal">
+          <span class="section__number">02.</span> Experience
+        </h2>
+        <div class="timeline">
+          <!-- EY -->
+          <article class="timeline__item reveal">
+            <div class="timeline__marker"></div>
+            <div class="glass-card timeline__card">
+              <div class="timeline__header">
+                <div>
+                  <h3 class="timeline__role">Fullstack Developer Pleno</h3>
+                  <p class="timeline__company">EY (Ernst &amp; Young)</p>
+                </div>
+                <span class="timeline__date">Mar 2026 — Present</span>
+              </div>
+              <p class="timeline__location">Recife, Pernambuco, Brazil</p>
+              <p class="timeline__desc">
+                Fullstack Web Developer specializing in Java-based enterprise solutions, 
+                delivering high-impact consulting projects for global clients.
+              </p>
+            </div>
+          </article>
+          <!-- Deloitte -->
+          <article class="timeline__item reveal">
+            <div class="timeline__marker"></div>
+            <div class="glass-card timeline__card">
+              <div class="timeline__header">
+                <div>
+                  <h3 class="timeline__role">Systems Analyst</h3>
+                  <p class="timeline__company">Deloitte</p>
+                </div>
+                <span class="timeline__date">Nov 2025 — Mar 2026</span>
+              </div>
+              <p class="timeline__location">Recife, Pernambuco, Brazil</p>
+              <p class="timeline__desc">
+                Analyzed and developed enterprise systems, collaborating with cross-functional 
+                teams on critical business applications.
+              </p>
+            </div>
+          </article>
+          <!-- Jala University -->
+          <article class="timeline__item reveal">
+            <div class="timeline__marker"></div>
+            <div class="glass-card timeline__card">
+              <div class="timeline__header">
+                <div>
+                  <h3 class="timeline__role">Backend Developer</h3>
+                  <p class="timeline__company">Jala University</p>
+                </div>
+                <span class="timeline__date">Jul 2023 — Nov 2025</span>
+              </div>
+              <p class="timeline__desc">
+                Fullstack Java Developer building robust backend services, APIs, and 
+                contributing to the institution's core technology platform over 2+ years.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════  SKILLS  ══════════════════════ -->
+    <section class="section" id="skills">
+      <div class="container">
+        <h2 class="section__heading reveal">
+          <span class="section__number">03.</span> Tech Stack
+        </h2>
+        <div class="skills__grid">
+          <!-- Backend -->
+          <div class="glass-card skill-group reveal-stagger">
+            <div class="skill-group__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 9l3 3-3 3"/><path d="M13 15h3"/><rect x="3" y="3" width="18" height="18" rx="2"/></svg>
+            </div>
+            <h3 class="skill-group__title">Backend</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">Java</span>
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">Spring Boot</span>
+              <span class="skill-tag">Quarkus</span>
+              <span class="skill-tag">Node.js</span>
+              <span class="skill-tag">API REST</span>
+              <span class="skill-tag">JUnit</span>
+              <span class="skill-tag">Microservices</span>
+            </div>
+          </div>
+          <!-- Frontend -->
+          <div class="glass-card skill-group reveal-stagger">
+            <div class="skill-group__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+            </div>
+            <h3 class="skill-group__title">Frontend</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">Angular</span>
+              <span class="skill-tag">React</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">HTML5</span>
+              <span class="skill-tag">CSS3</span>
+            </div>
+          </div>
+          <!-- DevOps -->
+          <div class="glass-card skill-group reveal-stagger">
+            <div class="skill-group__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 1v4"/><path d="M12 19v4"/><path d="M1 12h4"/><path d="M19 12h4"/><path d="M4.22 4.22l2.83 2.83"/><path d="M16.95 16.95l2.83 2.83"/><path d="M4.22 19.78l2.83-2.83"/><path d="M16.95 7.05l2.83-2.83"/></svg>
+            </div>
+            <h3 class="skill-group__title">DevOps &amp; Cloud</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">Docker</span>
+              <span class="skill-tag">Kubernetes</span>
+              <span class="skill-tag">AWS</span>
+              <span class="skill-tag">CI/CD</span>
+              <span class="skill-tag">Linux</span>
+              <span class="skill-tag">Git</span>
+            </div>
+          </div>
+          <!-- Databases -->
+          <div class="glass-card skill-group reveal-stagger">
+            <div class="skill-group__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+            </div>
+            <h3 class="skill-group__title">Databases</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">SQL</span>
+              <span class="skill-tag">NoSQL</span>
+              <span class="skill-tag">Database Modeling</span>
+              <span class="skill-tag">Versioning</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════  EDUCATION  ══════════════════════ -->
+    <section class="section" id="education">
+      <div class="container">
+        <h2 class="section__heading reveal">
+          <span class="section__number">04.</span> Education
+        </h2>
+        <div class="education__grid">
+          <article class="glass-card education__card reveal">
+            <span class="education__degree">Bachelor of Software Engineering</span>
+            <h3 class="education__school">Jala University</h3>
+            <span class="education__period">Jul 2023 — Jul 2027</span>
+          </article>
+          <article class="glass-card education__card reveal">
+            <span class="education__degree">Technology Degree — Information Technology</span>
+            <h3 class="education__school">UNINASSAU</h3>
+            <span class="education__period">Jan 2025 — Dec 2026</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════  CONTACT  ══════════════════════ -->
+    <section class="section" id="contact">
+      <div class="container contact__container">
+        <h2 class="section__heading reveal">
+          <span class="section__number">05.</span> Get in Touch
+        </h2>
+        <p class="contact__lead reveal">
+          I'm always open to discussing new projects, creative ideas, or opportunities to be part of something great.
+        </p>
+        <div class="contact__grid">
+          <a href="mailto:crislife987@gmail.com" class="glass-card contact-card reveal-stagger" aria-label="Send email">
+            <svg class="contact-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 4l-10 8L2 4"/></svg>
+            <span class="contact-card__label">Email</span>
+            <span class="contact-card__value">crislife987@gmail.com</span>
+          </a>
+          <a href="https://www.linkedin.com/in/cristian-santos-neves-56199a243" target="_blank" rel="noopener noreferrer" class="glass-card contact-card reveal-stagger" aria-label="Visit LinkedIn profile">
+            <svg class="contact-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            <span class="contact-card__label">LinkedIn</span>
+            <span class="contact-card__value">Cristian Santos Neves</span>
+          </a>
+          <a href="https://github.com/cristianneves" target="_blank" rel="noopener noreferrer" class="glass-card contact-card reveal-stagger" aria-label="Visit GitHub profile">
+            <svg class="contact-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+            <span class="contact-card__label">GitHub</span>
+            <span class="contact-card__value">github.com/cristianneves</span>
+          </a>
+          <a href="tel:+5581998888903" class="glass-card contact-card reveal-stagger" aria-label="Call phone number">
+            <svg class="contact-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            <span class="contact-card__label">Phone</span>
+            <span class="contact-card__value">+55 (81) 99888-8903</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ══════════════════════  FOOTER  ══════════════════════ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__text">
+        Designed &amp; Built by <span class="accent">Cristian Santos Neves</span>
+      </p>
+      <p class="footer__copy">&copy; 2026. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
